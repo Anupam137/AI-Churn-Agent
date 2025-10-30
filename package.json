@@ -1,0 +1,20 @@
+{
+  "name": "churn-prevention-system",
+  "version": "1.0.0",
+  "description": "AI-powered churn prevention system with Groq API and automated email engagement",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed-database.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.76.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "groq-sdk": "^0.34.0",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^7.0.10"
+  }
+}
